@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Rafael Garcia Mar",
+    "label": "Software Engineer & Researcher",
+    "email": "you@example.com",
+    "phone": "",
+    "url": "https://rafaelgm9.github.io",
+    "summary": "Software engineer and researcher working on AI and machine learning. (Placeholder: only used when site.cv.format is 'jsonresume'.)",
+    "location": { "city": "City", "countryCode": "XX" },
+    "profiles": [
+      { "network": "GitHub", "username": "rafaelgm9", "url": "https://github.com/rafaelgm9" }
+    ]
+  },
+  "education": [],
+  "work": [],
+  "awards": [],
+  "publications": [],
+  "skills": [],
+  "languages": [],
+  "interests": [],
+  "meta": {}
+}

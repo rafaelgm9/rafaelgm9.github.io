@@ -1,0 +1,5 @@
+# Google Scholar citation counts for the publications page.
+#
+# Keys are google_scholar_id values from papers.bib.
+# Counts are sourced from OpenAlex (https://openalex.org) and refreshed by
+# `yarn citations:update` (also run weekly by .github/workflows/update-citations.yml).

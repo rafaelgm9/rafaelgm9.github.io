@@ -1,0 +1,48 @@
+# RenderCV YAML format — https://docs.rendercv.com/
+# Used by the CV page when site.cv.format is 'rendercv'.
+# TODO: replace every placeholder below with your own details.
+
+cv:
+  name: Rafael Garcia Mar
+  location: Tucson, Arizona
+  email: you@example.com
+  website: https://rafaelgm9.github.io
+  summary: Working on AI and machine learning.
+  social_networks:
+    - network: GitHub
+      username: rafaelgm9
+
+  sections:
+    education:
+      - institution: University
+        area: Physics
+        degree: PhD
+        start_date: 2017
+        end_date: 2023
+        highlights:
+          - 'Thesis: Your thesis title'
+          - 'Advisor: Advisor name'
+
+    experience:
+      - company: Company
+        position: Machine Learning and Data Engineer
+        location: City, Country
+        start_date: 
+        end_date: 
+        highlights:
+          - Built and shipped ML systems
+          - Built data pipelines
+
+    publications:
+      - title: 'Placeholder: Your Paper Title Goes Here'
+        authors:
+          - Rafael Garcia Mar
+          - First Coauthor
+        date: 2026-12
+        journal: MNRAS
+
+    skills:
+      - label: Machine Learning
+        details: 
+      - label: Software Engineering
+        details: 
